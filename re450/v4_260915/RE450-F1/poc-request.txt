@@ -1,0 +1,6 @@
+[Step 1] Unauthenticated write-class request accepted by the setup-state authorization gate; on a device in the default auth state it returns HTTP 200 (the request passes the gate; the empty setup write reports command status 00003), while a configured device returns 401. The request body carries no field write.
+POST /?code=1&asyn=0 HTTP/1.1
+Host: <target>
+Content-Length: 12
+
+id 70|1,0,0
